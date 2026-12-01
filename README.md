@@ -16,6 +16,6 @@ Este espacio está dedicado a documentar mi progreso, apuntes y laboratorios pr�
 *   `03_Laboratorios/` → Prácticas caseras y análisis de logs/tráfico.
 
 ## 📈 Progreso
-- [x] Crear repositorio y definir objetivos.
-- [ ] Subir la Chuleta Express de fundamentos.
-- [ ] Completar la primera sala de TryHackMe (SOC Fundamentals).
+- [-] Crear repositorio y definir objetivos.
+- [-] Subir la Chuleta Express de fundamentos.
+- [-] Completar la primera sala de TryHackMe (SOC Fundamentals).
