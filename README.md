@@ -11,11 +11,11 @@ Este espacio está dedicado a documentar mi progreso, apuntes y laboratorios pr�
 *   Construir un portafolio de análisis de incidentes y triaje de alertas.
 
 ## 📂 Estructura del Repositorio
-*   `01_Chuleta_Express.md` → Resumen visual de fundamentos (Redes, puertos, malware, etc.).
+*   `01_Fundamentos_SOC.md` → Resumen visual de fundamentos (Redes, puertos, malware, etc.).
 *   `02_Apuntes_TryHackMe/` → Notas y resoluciones de las salas de TryHackMe.
 *   `03_Laboratorios/` → Prácticas caseras y análisis de logs/tráfico.
 
 ## 📈 Progreso
 - [x] Crear repositorio y definir objetivos.
 - [x] Subir la Chuleta Express de fundamentos.
-- [] Completar la primera sala de TryHackMe (SOC Fundamentals).
+- [x] Completar la primera sala de TryHackMe (SOC Fundamentals).
