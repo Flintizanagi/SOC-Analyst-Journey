@@ -77,16 +77,17 @@ Para que no te vuelvas a liar, imagínate un edificio de alta seguridad (una emp
 *	Auditor GRC (El inspector de sanidad/normativa): Va con una libreta comprobando si las cerraduras cumplen la normativa de seguridad (PCI DSS) y si los papeles están en regla.
 
 ## 11. Five Ws
-* Who/Quién: qué usuario ha iniciado sesión, ha ejecutado el comando o ha descargado el archivo
-* What/Qué: qué acción concreta o secuencia de eventos se ha llevado a cabo
-* When/Cuando: cuándo comenzó y terminó exactamente la actividad sospechosa
-* Where/Dónde: qué dispositivo, dirección IP o sitio web estuvo implicado en la alerta
-* Why/Por qué: la «W» más importante, el razonamiento que sustenta tu veredicto final
 
- ## 11.1. Ejemplo:
- 
- * Who/Quién: e.huffman@tryhackme.thm (Target) & support@microsoft.com (Attacker/Spoofed).
- * What/Qué: Email de phishing con adjunto REPORT.rar.
- * When/Cuando: 27/03/2025 19:25.
- * Where/Where: Bandeja de entrada / Servidor de correo.
- * Why/Por qué: SPF/DKIM fail + Ingeniería social + Extensión peligrosa.
+* **Who/Quién:** qué usuario ha iniciado sesión, ha ejecutado el comando o ha descargado el archivo
+* **What/Qué:** qué acción concreta o secuencia de eventos se ha llevado a cabo
+* **When/Cuando:** cuándo comenzó y terminó exactamente la actividad sospechosa
+* **Where/Dónde:** qué dispositivo, dirección IP o sitio web estuvo implicado en la alerta
+* **Why/Por qué:** la «W» más importante, el razonamiento que sustenta tu veredicto final
+
+### 11.1 Ejemplo Práctico
+
+* **Who/Quién:** e.huffman@tryhackme.thm (Target) & support@microsoft.com (Attacker/Spoofed).
+* **What/Qué:** Email de phishing con adjunto REPORT.rar.
+* **When/Cuando:** 27/03/2025 19:25.
+* **Where/Dónde:** Bandeja de entrada / Servidor de correo.
+* **Why/Por qué:** SPF/DKIM fail + Ingeniería social + Extensión peligrosa.
