@@ -13,7 +13,7 @@ Este documento es una criba de mis apuntes generales de ciberseguridad, enfocada
 9. [Criptografía](#9-criptografía-para-entender-logs-y-tráfico)
 10. [El truco mental para recordar los roles](#10-el-truco-mental-para-recordar-los-roles)
 11. [Five Ws](#11-five-ws)
-12. [Escala Alertas Nivel2](#12-Escala de Alertas)
+12. [Escalar la alerta a L2](#12-escalar-la-alerta-a-l2)
 
 ## 1. Roles y Equipos
 *   🔵 **Blue Team (Defensa):** Mi enfoque actual. Monitorización, detección y respuesta a incidentes. Certificaciones: Security+, CySA+.
