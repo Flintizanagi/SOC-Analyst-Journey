@@ -66,7 +66,7 @@ Identificar tráfico malicioso empieza por saber qué puerto está usando.
 *   **Hash:** Unidireccional (SHA-256). Integridad.
 *   **Híbrido:** TLS/SSL (RSA/ECC + AES). Lo que usa internet.
 
-## 10. 🧠 El truco mental para recordar los roles
+## 10. El truco mental para recordar los roles
 Para que no te vuelvas a liar, imagínate un edificio de alta seguridad (una empresa):
 *	SOC L1 (El vigilante de la puerta): Está mirando las cámaras (SIEM). Si suena una alarma (alerta), él mira a ver si es un gato o un ladrón. Si es un ladrón, avisa al de arriba. (Triaje).
 *	SOC L2 (El policía de investigación): El L1 le pasa el caso. Él va a la escena del crimen, analiza las huellas (malware), interroga a los testigos (logs) y contiene la amenaza. (Análisis profundo).
@@ -75,3 +75,16 @@ Para que no te vuelvas a liar, imagínate un edificio de alta seguridad (una emp
 *	Pentester (El simulador de robos): La empresa le contrata para que intente entrar por la ventana y ver si la cerradura es buena. (Buscar vulnerabilidades).
 *	Threat Researcher (El espía/analista de inteligencia): Se pasa el día leyendo foros de hackers y leyendo informes para saber qué banda de ladrones (FIN7) está atacando la ciudad.
 *	Auditor GRC (El inspector de sanidad/normativa): Va con una libreta comprobando si las cerraduras cumplen la normativa de seguridad (PCI DSS) y si los papeles están en regla.
+
+## 11. Five Ws
+* Who/Quién: qué usuario ha iniciado sesión, ha ejecutado el comando o ha descargado el archivo
+* What/Qué: qué acción concreta o secuencia de eventos se ha llevado a cabo
+* When/Cuando: cuándo comenzó y terminó exactamente la actividad sospechosa
+* Where/Dónde: qué dispositivo, dirección IP o sitio web estuvo implicado en la alerta
+* Why/Por qué: la «W» más importante, el razonamiento que sustenta tu veredicto final
+  Ejemplo:
+Who/Quién: e.huffman@tryhackme.thm (Target) & support@microsoft.com (Attacker/Spoofed).
+What/Qué: Email de phishing con adjunto REPORT.rar.
+When/Cuando: 27/03/2025 19:25.
+Where/Where: Bandeja de entrada / Servidor de correo.
+Why/Por qué: SPF/DKIM fail + Ingeniería social + Extensión peligrosa.
