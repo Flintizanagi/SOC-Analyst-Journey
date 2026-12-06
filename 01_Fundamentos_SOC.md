@@ -106,6 +106,7 @@ Para que no te vuelvas a liar, imagínate un edificio de alta seguridad (una emp
 * **Why/Por qué:** SPF/DKIM fail + Ingeniería social + Extensión peligrosa.
 
 ## 12. Después de haber hecho un veredicto y escrito su informe de alerta, debe elegir si desea escalar la alerta a L2. Una vez más, la respuesta puede diferir de un equipo a otro, pero las siguientes recomendaciones generalmente encajarían más SOC Equipos. Deberías escalar las alertas si:
+
 * La alerta es un indicador de un ciberataque importante que requiere una investigación más profunda o DFIR
 * Se requieren acciones de remediación como la eliminación de malware, el aislamiento del host o el restablecimiento de contraseñas
 * Se requiere comunicación con clientes, socios, administración o agencias de aplicación de la ley
