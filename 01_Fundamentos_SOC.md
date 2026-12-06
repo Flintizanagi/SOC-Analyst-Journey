@@ -13,6 +13,7 @@ Este documento es una criba de mis apuntes generales de ciberseguridad, enfocada
 9. [Criptografía](#9-criptografía-para-entender-logs-y-tráfico)
 10. [El truco mental para recordar los roles](#10-el-truco-mental-para-recordar-los-roles)
 11. [Five Ws](#11-five-ws)
+12. [Escala Alertas Nivel2](#12-Escala de Alertas)
 
 ## 1. Roles y Equipos
 *   🔵 **Blue Team (Defensa):** Mi enfoque actual. Monitorización, detección y respuesta a incidentes. Certificaciones: Security+, CySA+.
@@ -103,3 +104,9 @@ Para que no te vuelvas a liar, imagínate un edificio de alta seguridad (una emp
 * **When/Cuando:** 27/03/2025 19:25.
 * **Where/Dónde:** Bandeja de entrada / Servidor de correo.
 * **Why/Por qué:** SPF/DKIM fail + Ingeniería social + Extensión peligrosa.
+
+## 12. Después de haber hecho un veredicto y escrito su informe de alerta, debe elegir si desea escalar la alerta a L2. Una vez más, la respuesta puede diferir de un equipo a otro, pero las siguientes recomendaciones generalmente encajarían más SOC Equipos. Deberías escalar las alertas si:
+* La alerta es un indicador de un ciberataque importante que requiere una investigación más profunda o DFIR
+* Se requieren acciones de remediación como la eliminación de malware, el aislamiento del host o el restablecimiento de contraseñas
+* Se requiere comunicación con clientes, socios, administración o agencias de aplicación de la ley
+* Simplemente no entiende completamente la alerta y necesita ayuda de analistas más senior
