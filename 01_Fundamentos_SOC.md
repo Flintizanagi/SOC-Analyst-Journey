@@ -1,6 +1,18 @@
 # 🛡️ Fundamentos Clave para un Analista SOC N1 (Blue Team)
 
 Este documento es una criba de mis apuntes generales de ciberseguridad, enfocada exclusivamente en los conocimientos técnicos y operativos necesarios para el día a día en un Security Operations Center (SOC).
+## 📑 Índice
+1. [Roles y Equipos](#1-roles-y-equipos)
+2. [Comandos de Red Clave](#2-comandos-de-red-clave-diagnóstico)
+3. [Puertos y Protocolos](#3-puertos-y-protocolos-el-pan-de-cada-día-del-soc)
+4. [Clasificación de Activos](#4-clasificación-de-activos)
+5. [Herramientas de Análisis](#5-herramientas-de-análisis-enfoque-defensivo)
+6. [Amenazas Comunes](#6-amenazas-comunes-qué-buscar)
+7. [Ataques de Red](#7-ataques-de-red-dosddos)
+8. [Gestión de Incidentes](#8-gestión-de-incidentes-y-contingencias)
+9. [Criptografía](#9-criptografía-para-entender-logs-y-tráfico)
+10. [El truco mental para recordar los roles](#10-el-truco-mental-para-recordar-los-roles)
+11. [Five Ws](#11-five-ws)
 
 ## 1. Roles y Equipos
 *   🔵 **Blue Team (Defensa):** Mi enfoque actual. Monitorización, detección y respuesta a incidentes. Certificaciones: Security+, CySA+.
