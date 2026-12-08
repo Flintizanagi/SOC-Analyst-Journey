@@ -113,3 +113,16 @@ Después de haber hecho un veredicto y escrito su informe de alerta, debe elegir
 * **Se requieren acciones de remediación como la eliminación de malware, el aislamiento del host o el restablecimiento de contraseñas**
 * **Se requiere comunicación con clientes, socios, administración o agencias de aplicación de la ley**
 * **Simplemente no entiende completamente la alerta y necesita ayuda de analistas más senior**
+
+## 13 Caso: Compromiso de Servidor Web (Reverse Shell)
+
+**Análisis de la alerta:**
+*   **El ataque:** Un atacante explotó `w3wp.exe` (servidor web IIS) para ejecutar un reverse shell (`revshell.exe`) desde `C:\Users\Public\`.
+*   **El objetivo:** Reconocimiento de Active Directory (comandos `nltest`, `net group`) con máximos privilegios (`NT AUTHORITY\SYSTEM`).
+*   **Veredicto:** True Positive (Crítico).
+
+**Lecciones aprendidas (Red Flags):**
+
+1.  Procesos ejecutándose desde `C:\Users\Public\` o `C:\Temp\` son altamente sospechosos.
+2.  Si un servidor web (`w3wp.exe`) genera procesos hijos como `cmd.exe` o scripts, es indicio de Web Shell.
+3.  Comandos como `nltest` o `net group "Domain Admins"` son típicos de un atacante buscando moverse por la red.
