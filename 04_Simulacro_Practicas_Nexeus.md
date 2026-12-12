@@ -28,4 +28,4 @@ Auditoría de una empresa con 4 fallos de seguridad detectados.
 *   **Acción tomada:** Escalar al L2 / Equipo de IT. No se cierra la alerta como Falso Positivo.
 *   **Comentario del reporte:** *"TP. Actividad coincide con el ticket de mantenimiento #4022 (IP 10.0.0.55). Sin embargo, 13 fallos de login son altamente sospechosos. Posible malware en el equipo del técnico o suplantación de IP. Escalo para verificar con el técnico (Juan Pérez) que él está realizando la acción y no un atacante".*
 
-**Lección aprendida:** Nunca cerrar una alerta como Falso Positivo solo porque hay un ticket. El contexto autorizado no exime de investigar la anomalía.
+**Lección aprendida:** Nunca cerrar una alerta como Falso Positivo solo porque hay un ticket. El contexto autorizado no exime de investigar la anomalía. ("El ticket justifica el acceso, pero no los 13 fallos. Podría ser un atacante usando la IP de Juan (IP Spoofing) o un malware en su equipo".)
