@@ -1,9 +1,9 @@
 # 🛡️ Simulacro Práctico: Auditoría de Riesgos (Nexeus Big Data)
 
 ## Escenario
-Auditoría de una empresa con 4 fallos de seguridad detectados.
+## Caso 1: 🚨 Auditoría de una empresa con 4 fallos de seguridad detectados.
 
-## Priorización (Top 2 Riesgos)
+**Priorización (Top 2 Riesgos)**
 
 **1. Servidor de BBDD con contraseña por defecto (`admin123`) expuesto a Internet.**
 *   **Justificación:** Es un riesgo de severidad Crítica. La probabilidad de explotación es altísima porque los escáneres automatizados buscan este tipo de configuraciones. El impacto es total (fuga de datos de clientes).
@@ -45,3 +45,19 @@ Auditoría de una empresa con 4 fallos de seguridad detectados.
 3.  **Plan de Continuidad:** No se apaga la web. Se aplica el parche en caliente (en horario de madrugada) o se restringe temporalmente la visualización de facturas a una sola al día mientras se despliega la corrección.
 
 **Lección aprendida:** La seguridad web no se basa en ocultar elementos visuales, sino en validar cada petición en el servidor. Y siempre hay que buscar la forma de aplicar la seguridad sin detener la facturación de la empresa.
+
+## 🚨 Caso 4: Ransomware en Marketing
+
+**Escenario:** Alerta crítica de cifrado masivo de archivos en el equipo `PC-MARKETING-04` por abrir un archivo adjunto falso (`Invoice_2026.pdf.exe`). El malware está cifrando archivos en red y exfiltrando datos a una IP externa.
+
+**Análisis de Prioridades (Incident Response):**
+*   **Acción 1 (Inmediata): Aislar el equipo (Network Containment).** No apagar el equipo (para preservar la memoria RAM y evitar corrupción de archivos). Aislarlo detiene el cifrado de carpetas compartidas y la exfiltración de datos.
+*   **Acción 2: Bloquear la IP externa en el Firewall perimetral.** Evita que otros equipos se comuniquen con el servidor de Comando y Control (C2).
+*   **Acción 3: Análisis forense.** Extraer la memoria RAM y analizarla para buscar las claves de descifrado.
+*   **Acción 4: Restauración.** Limpiar el equipo y restaurar los archivos desde los backups offline.
+
+**Gestión del Factor Humano (Laura García):**
+*   **Error a evitar:** Culpar al empleado. Es una víctima de ingeniería social (phishing).
+*   **Medida:** Reunión de debriefing empática, reporte del incidente al jefe de departamento y derivación obligatoria a un curso de concienciación en seguridad (Security Awareness).
+
+**Lección aprendida:** Ante un ransomware, la contención local (aislar el host) es más urgente que el bloqueo perimetral. No apagar los equipos infectados para no perder la memoria volátil.
