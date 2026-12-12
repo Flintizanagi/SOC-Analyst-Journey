@@ -16,3 +16,16 @@ Auditoría de una empresa con 4 fallos de seguridad detectados.
 ## Riesgos Descartados (para más adelante)
 *   *Pendrive común:* Se solucionará implementando una política de uso de dispositivos (bloqueo de USBs o software de gestión).
 *   *Antivirus del CEO:* Se actualizará forzadamente desde el servidor de IT.
+
+## 🚨 Caso 2: Alerta de Fuerza Bruta vs. Mantenimiento Autorizado
+
+**Escenario:** Alerta de 13 logins fallidos seguidos de un login exitoso y creación de usuario Admin. Coincide con un ticket de mantenimiento de IT.
+
+**Resolución (Veredicto):** True Positive (TP) - Actividad Autorizada con Matices.
+
+**Justificación:**
+*   Existe un ticket de mantenimiento para el servidor, pero la actividad (13 fallos de login) es anómala y sospechosa. Un técnico no debería fallar 13 veces.
+*   **Acción tomada:** Escalar al L2 / Equipo de IT. No se cierra la alerta como Falso Positivo.
+*   **Comentario del reporte:** *"TP. Actividad coincide con el ticket de mantenimiento #4022 (IP 10.0.0.55). Sin embargo, 13 fallos de login son altamente sospechosos. Posible malware en el equipo del técnico o suplantación de IP. Escalo para verificar con el técnico (Juan Pérez) que él está realizando la acción y no un atacante".*
+
+**Lección aprendida:** Nunca cerrar una alerta como Falso Positivo solo porque hay un ticket. El contexto autorizado no exime de investigar la anomalía.
