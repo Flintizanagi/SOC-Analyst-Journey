@@ -13,7 +13,7 @@
 *   **Justificación:** Violación del Principio de Menor Privilegio. Si la cuenta del becario es comprometida (ej. phishing), el atacante tendría control total sobre las comunicaciones de la empresa.
 *   **Medida correctiva:** Revocar permisos de Admin Global inmediatamente y asignarle un rol de usuario estándar.
 
-## Riesgos Descartados (para más adelante)
+**Riesgos Descartados (para más adelante)**
 *   *Pendrive común:* Se solucionará implementando una política de uso de dispositivos (bloqueo de USBs o software de gestión).
 *   *Antivirus del CEO:* Se actualizará forzadamente desde el servidor de IT.
 
