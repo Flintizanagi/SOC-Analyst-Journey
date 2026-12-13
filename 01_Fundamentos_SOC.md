@@ -126,3 +126,29 @@ Después de haber hecho un veredicto y escrito su informe de alerta, debe elegir
 1.  Procesos ejecutándose desde `C:\Users\Public\` o `C:\Temp\` son altamente sospechosos.
 2.  Si un servidor web (`w3wp.exe`) genera procesos hijos como `cmd.exe` o scripts, es indicio de Web Shell.
 3.  Comandos como `nltest` o `net group "Domain Admins"` son típicos de un atacante buscando moverse por la red.
+
+## 14. Anatomía de una URL
+
+Para un analista de SOC, entender cómo se descompone una URL es fundamental para analizar logs de tráfico web (Proxies, Firewalls, WAF) y detectar ataques.
+
+### Estructura Básica
+`https://blog.mailchimp.com/resources`
+*   **Scheme (Esquema/Protocolo):** `https://` → Indica el protocolo de transferencia. `HTTP` es sin cifrar, `HTTPS` es cifrado (el estándar actual).
+*   **Subdomain (Subdominio):** `blog` → Clasifica el contenido (ej. `www`, `support`, `api`).
+*   **Second-level domain (Dominio de segundo nivel):** `mailchimp` → El nombre de la empresa/organización. Es la parte más importante para identificar la web real.
+*   **Top-level domain (TLD/Dominio de nivel superior):** `.com` → Indica el tipo de organización (`.com` comercial, `.gov` gobierno, `.es` país, etc.).
+*   **Subdirectory (Subdirectorio/Ruta):** `/resources` → La ruta o carpeta dentro del servidor web.
+
+### Estructura Compleja
+`https://blog.mailchimp.com:80/resources?query=email-marketing#section`
+
+*   **Port (Puerto):** `:80` → Identifica el puerto del servidor (80 para HTTP, 443 para HTTPS). Normalmente el navegador lo oculta si es el puerto por defecto.
+*   **Path (Ruta):** `/resources` → Ubicación exacta del archivo o página en el servidor.
+*   **Query (Consulta):** `?query=email-marketing` → Comienza con `?` e indica una búsqueda o filtro.
+*   **Parameters (Parámetros):** `query=email-marketing` → Variables separadas por `&` (ej. `?id=1&user=admin`). **Punto clave para ataques de inyección.**
+*   **Fragment (Fragmento):** `#section` → Comienza con `#` y dirige al navegador a una parte específica (ancla) de la página web.
+
+### 🕵️‍♂️ Perspectiva SOC: ¿Dónde miramos?
+*   **Subdominios raros:** Un atacante puede usar `login-microsoft-update.com` (Typosquatting) para engañar a los usuarios.
+*   **Parámetros sospechosos:** Si en el log ves `?id=1' OR '1'='1`, es un intento de SQL Injection.
+*   **Rutas de descarga:** Rutas como `/download/file.exe` o `/uploads/revshell.php` son alertas rojas de malware o webshells.
