@@ -14,7 +14,7 @@ Este documento es una criba de mis apuntes generales de ciberseguridad, enfocada
 10. [El truco mental para recordar los roles](#10-el-truco-mental-para-recordar-los-roles)
 11. [Five Ws](#11-five-ws)
 12. [Escalar la alerta a L2](#12-escalar-la-alerta-a-l2)
-13. [Caso: Compromiso de Servidor Web (Reverse Shell)](#13-Compromiso-de-Servidor-Web)
+13. [Caso: Compromiso de Servidor Web (Reverse Shell)](#13-caso-compromiso-de-servidor-web-reverse-shell)
 14. [Anatomía de una URL](#14-Anatomía-de-una-URL)
 
 ## 1. Roles y Equipos
