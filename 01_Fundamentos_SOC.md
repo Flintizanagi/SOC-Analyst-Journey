@@ -116,7 +116,7 @@ Después de haber hecho un veredicto y escrito su informe de alerta, debe elegir
 * **Se requiere comunicación con clientes, socios, administración o agencias de aplicación de la ley**
 * **Simplemente no entiende completamente la alerta y necesita ayuda de analistas más senior**
 
-## 13 Caso: Compromiso de Servidor Web (Reverse Shell)
+## 13. Caso: Compromiso de Servidor Web (Reverse Shell)
 
 **Análisis de la alerta:**
 *   **El ataque:** Un atacante explotó `w3wp.exe` (servidor web IIS) para ejecutar un reverse shell (`revshell.exe`) desde `C:\Users\Public\`.
