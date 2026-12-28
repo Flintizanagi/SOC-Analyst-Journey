@@ -1,4 +1,4 @@
-```markdown
+
 # 🌐 Web, HTTP, CIA y Criptografía (Pre Security)
 
 Apuntes cribados del path Pre Security: fundamentos web, tríada CIA, criptografía y mentalidad defensiva.
@@ -145,4 +145,3 @@ document.getElementById("demo").innerHTML = "Nuevo contenido";
 2. **Attack awareness.**
 3. **Risk prioritization.**
 4. **Continuous adaptation.**
-```
