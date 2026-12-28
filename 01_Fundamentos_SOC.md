@@ -14,6 +14,8 @@ Este documento es una criba de mis apuntes generales de ciberseguridad, enfocada
 10. [El truco mental para recordar los roles](#10-el-truco-mental-para-recordar-los-roles)
 11. [Five Ws](#11-five-ws)
 12. [Escalar la alerta a L2](#12-escalar-la-alerta-a-l2)
+13. [13 Caso: Compromiso de Servidor Web (Reverse Shell)](#13-Compromiso-de-Servidor-Web)
+14. [14 Anatomía de una URL](#14-Anatomía-de-una-URL-l2)
 
 ## 1. Roles y Equipos
 *   🔵 **Blue Team (Defensa):** Mi enfoque actual. Monitorización, detección y respuesta a incidentes. Certificaciones: Security+, CySA+.
