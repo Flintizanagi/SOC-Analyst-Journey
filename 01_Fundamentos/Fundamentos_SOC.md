@@ -16,6 +16,7 @@ Este documento es una criba de mis apuntes generales de ciberseguridad, enfocada
 12. [Escalar la alerta a L2](#12-escalar-la-alerta-a-l2)
 13. [Caso: Compromiso de Servidor Web (Reverse Shell)](#13-caso-compromiso-de-servidor-web-reverse-shell)
 14. [Anatomía de una URL](#14-Anatomía-de-una-URL)
+15. [Principios de Ciberseguridad y Factores de Autenticación](#15-Principios-de-Ciberseguridad-y-Factores-de-Autenticación)
 
 ## 1. Roles y Equipos
 *   🔵 **Blue Team (Defensa):** Mi enfoque actual. Monitorización, detección y respuesta a incidentes. Certificaciones: Security+, CySA+.
@@ -154,3 +155,23 @@ Para un analista de SOC, entender cómo se descompone una URL es fundamental par
 *   **Subdominios raros:** Un atacante puede usar `login-microsoft-update.com` (Typosquatting) para engañar a los usuarios.
 *   **Parámetros sospechosos:** Si en el log ves `?id=1' OR '1'='1`, es un intento de SQL Injection.
 *   **Rutas de descarga:** Rutas como `/download/file.exe` o `/uploads/revshell.php` son alertas rojas de malware o webshells.
+
+## 15. Principios de Ciberseguridad y Factores de Autenticación
+
+| Principio | Descripción | Ejemplo práctico / SOC |
+| :--- | :--- | :--- |
+| **Inventariado de red** | Registro de todos los dispositivos conectados. | Detectar un portátil desconocido conectado a la red interna. |
+| **Uso de proxies** | Filtran y controlan el tráfico web. | Bloquear acceso a páginas de descargas ilegales o infectadas. |
+| **Zona desmilitarizada (DMZ)** | Área intermedia entre red interna y externa, aislada por cortafuegos. | Servidor web público alojado en la DMZ para evitar que afecte a la LAN. |
+| **Texto en claro** | Información original antes de ser cifrada. | `"Hola Cristian"` antes de aplicar cifrado AES. |
+| **Fuerza bruta** | Método de ataque que prueba todas las combinaciones posibles. | Probar millones de contraseñas hasta encontrar la correcta. |
+| **VPN** | Red privada virtual que cifra la conexión entre dos puntos. | Conectarse desde casa a la red corporativa sin exponer datos. |
+| **Inspección profunda (DPI)** | Analiza el contenido de los paquetes de red. | Detectar si se envían datos confidenciales por canales no autorizados. |
+| **Cuentas integradas (Windows)** | Cuentas predeterminadas creadas al instalar el sistema. | `"Administrador"` y `"Invitado"` en Windows Server. |
+| **Contraseña robusta** | Difícil de adivinar, con variedad de caracteres. | `M4dr1d#2025!Segura` |
+| **Expiración de contraseña** | El sistema obliga a cambiarla tras cierto tiempo. | Cambiar la contraseña cada 90 días para evitar accesos prolongados no autorizados. |
+
+### Factores de autenticación
+* **Algo que se sabe:** contraseña, PIN.
+* **Algo que se tiene:** tarjeta, token, llave física.
+* **Algo que se es:** huella, rostro, iris.
